@@ -1,6 +1,5 @@
 # Hi, I'm Samarth 👋
-
-Final-year **Diploma in AI & ML** student at RMDIT, Chinchwad.  
+  
 I build AI-powered tools, automation pipelines, and data-driven applications.
 
 ---
@@ -9,9 +8,9 @@ I build AI-powered tools, automation pipelines, and data-driven applications.
 
 **Languages:** Python, SQL, JavaScript (basic)  
 **AI / ML:** LLM APIs (Claude, Ollama), Generative AI, Prompt Engineering, NLP  
-**Automation:** n8n, Make.com, REST APIs  
-**Data & Viz:** Pandas, NumPy, yFinance, Plotly, Streamlit, SQLAlchemy  
-**Tools:** Git, GitHub, VS Code, Tailwind CSS
+**Automation:** n8n  
+**Data & Viz:** Pandas, NumPy, yFinance,  
+**Tools:** Git, GitHub, VS Code
 
 ---
 
@@ -25,18 +24,11 @@ I build AI-powered tools, automation pipelines, and data-driven applications.
 - AI-driven BULLISH / BEARISH / NEUTRAL prediction engine
 - Interactive candlestick dashboard with RSI, MACD, Moving Averages
 
-### Yuki — AI Animated Chatbot
-> Live2D · ElevenLabs TTS · Groq API · JavaScript
 
-- 2D animated AI companion with real-time emotional reactions
-- Voice output via ElevenLabs + fast LLM responses via Groq
-- Visual novel-style UI with touch interactions and cursor tracking
-
----
 
 ## 📌 Currently
 
-- 🔨 Building AI automation workflows with n8n + Claude API
+- 🔨 Building AI automation workflows with n8n + Groq API
 - 📚 Learning AI agents and LLM-powered pipelines
 - 🎯 Open to **paid internships** and **freelance projects**
 
@@ -45,8 +37,6 @@ I build AI-powered tools, automation pipelines, and data-driven applications.
 ## 📫 Reach me
 
 **Email:** samarthkoli455@gmail.com  
-**Phone:** 9209242258
 
 ---
 
-*"Build things. Ship them. Improve."*
