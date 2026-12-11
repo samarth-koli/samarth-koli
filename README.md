@@ -35,7 +35,7 @@
 
 </td>
 <td width="35%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/samarth-koli/samarth-koli/main/art/avatar-luffy.png" width="175" alt="Samarth Koli Avatar" />
+  <img src="https://raw.githubusercontent.com/samarth-koli/samarth-koli/main/art/luffy-wave.png" width="145" alt="Luffy Waving Sticker" />
 </td>
 </tr>
 </table>
@@ -61,48 +61,12 @@
 
 <br/>
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://ai-appointment-chatbot.vercel.app">Nova AI — Appointment Booking Chatbot</a></h3>
-      <p><strong>Live AI Assistant</strong> powered by <code>Groq</code> &amp; <code>Llama 3.1-8B</code> with step-locked prompt flow preventing cross-turn data contamination, self-correcting field extraction, and a Google Sheets admin dashboard with CSV export.</p>
-      <sub><code>Groq</code> · <code>Llama 3.1</code> · <code>Apps Script</code> · <code>Vercel</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ SecureSpace AI — Security Scanning Platform</h3>
-      <p>Multi-agent security scanner (coordinator, scanner, reporter, remediation) running <strong>7 concurrent asyncio scanners</strong> mapped to CWE, producing 0–100 scores, fix suggestions, and JSON/MD/PDF/DOCX exports.</p>
-      <sub><code>Python</code> · <code>FastAPI</code> · <code>Firestore</code> · <code>Docker</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 ADAP AI — Automated Data Analytics Platform</h3>
-      <p>8-stage automated data intelligence pipeline featuring a Gate 1 quality-score formula and validation engine for end-to-end pipeline integrity, shipped as a containerized app with Docker Compose.</p>
-      <sub><code>Python</code> · <code>FastAPI</code> · <code>Docker Compose</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 StockSense v2.0 — Financial Intelligence Pipeline</h3>
-      <p>Automated OHLCV ingestion across 16 tickers via yFinance paired with an LSTM forecasting &amp; backtesting engine and an interactive Streamlit dashboard (RSI, MACD, candlesticks, market signals).</p>
-      <sub><code>Python</code> · <code>LSTM</code> · <code>Streamlit</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📓 Journal — Private Journaling App <sub><em>(Google Cloud Gen AI Academy APAC, Cohort 3)</em></sub></h3>
-      <p>Privacy-first journaling web app with Google sign-in, per-user Firestore security rules, mood &amp; habit tracking, and Google Drive backup &amp; restore.</p>
-      <sub><code>Firebase</code> · <code>Firestore</code> · <code>Google Drive API</code></sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
 <h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=samarth-koli&hide_border=true&background=0D1117&ring=00D9FF&fire=A855F7&currStreakLabel=00D9FF&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=samarth-koli&hide_border=true&background=0D1117&ring=00D9FF&fire=A855F7&currStreakLabel=00D9FF&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak Stats" valign="middle" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/samarth-koli/samarth-koli/main/art/luffy-crossed.png" height="185" alt="Luffy Crossed Arms Sticker" valign="middle" />
 </p>
 
 <p align="center">
@@ -130,7 +94,9 @@
   </a>
 </p>
 
-<br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/samarth-koli/samarth-koli/main/art/luffy-peace.png" height="145" alt="Luffy Peace Sticker" />
+</p>
 
 <p align="center">
   See you in the next commit ⚡
