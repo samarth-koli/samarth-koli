@@ -86,7 +86,7 @@
 <h2 align="center">🌐 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samarth-koli">
+  <a href="https://www.linkedin.com/in/samarth-koli-022b4235b/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:samarthkoli455@gmail.com">
