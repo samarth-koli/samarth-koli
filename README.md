@@ -27,7 +27,7 @@
 <tr>
 <td width="65%" valign="top">
 
-- 🎓 **2nd Year B.Tech IT** student at Bharati Vidyapeeth University, Pune *(with a Diploma in AI & ML)*.
+- 🎓 **2nd Year B.Tech IT** student at Bharati Vidyapeeth University, Pune *(Diploma in AI & ML)*.
 - 🧠 Curious builder exploring **AI & LLMs, Full-Stack Web, Security & Automation**.
 - 🛠️ Love turning raw ideas into working systems — from multi-agent security scanners and data pipelines to AI chatbots.
 - 🚀 Always experimenting with new tools, breaking things to understand how they work, and shipping faster.
